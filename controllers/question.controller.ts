@@ -319,7 +319,7 @@ export class QuestionController {
         });
       }
       [1, 2, 3].forEach((ordreQuestion) => {
-        if (record[CSVCompetColumns.ORDRE] === ordreQuestion) {
+        if (parseInt(record[CSVCompetColumns.ORDRE]) === ordreQuestion) {
           if (!record[CSVCompetColumns.MAUVAISE_REPONSE_1]) {
             erreurs.push({
               ligne: index + 1,
@@ -340,7 +340,7 @@ export class QuestionController {
         }
       });
       [4, 5, 6].forEach((ordreQuestion) => {
-        if (record[CSVCompetColumns.ORDRE] === ordreQuestion) {
+        if (parseInt(record[CSVCompetColumns.ORDRE]) === ordreQuestion) {
           if (
             !record[CSVCompetColumns.MAUVAISE_REPONSE_1] ||
             !record[CSVCompetColumns.MAUVAISE_REPONSE_2] ||
@@ -355,7 +355,7 @@ export class QuestionController {
         }
       });
       [7, 8, 9, 10, 11, 12].forEach((ordreQuestion) => {
-        if (record[CSVCompetColumns.ORDRE] === ordreQuestion) {
+        if (parseInt(record[CSVCompetColumns.ORDRE]) === ordreQuestion) {
           if (
             record[CSVCompetColumns.MAUVAISE_REPONSE_1] ||
             record[CSVCompetColumns.MAUVAISE_REPONSE_2] ||
@@ -386,7 +386,7 @@ export class QuestionController {
         });
       }
       if (
-        ![7.8].includes(record[CSVCompetColumns.ORDRE]) &&
+        ![7, 8].includes(parseInt(record[CSVCompetColumns.ORDRE])) &&
         record[CSVCompetColumns.ALIASES]
       ) {
         erreurs.push({

@@ -235,6 +235,7 @@ export class App {
               ...question,
               id: Number(question.id),
               id_theme: question.id_theme ? Number(question.id_theme) : null,
+              ordre: question.ordre ? Number(question.ordre) : null,
             };
           }),
         );
@@ -308,6 +309,7 @@ export class App {
                 ...question,
                 id: Number(question.id),
                 id_theme: question.id_theme ? Number(question.id_theme) : null,
+                ordre: question.ordre ? Number(question.ordre) : null,
               };
             }),
           );
@@ -379,6 +381,7 @@ export class App {
                 ...question,
                 id: Number(question.id),
                 id_theme: question.id_theme ? Number(question.id_theme) : null,
+                ordre: question.ordre ? Number(question.ordre) : null,
               };
             }),
           );
@@ -439,6 +442,7 @@ export class App {
                 ...question,
                 id: Number(question.id),
                 id_theme: question.id_theme ? Number(question.id_theme) : null,
+                ordre: question.ordre ? Number(question.ordre) : null,
               };
             }),
           });
